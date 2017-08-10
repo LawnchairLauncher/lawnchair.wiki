@@ -10,7 +10,7 @@ Open the settings, go to "Debug" and tap "Restart Lawnchair".
 Open the settings, go to "Behaviour" and toggle the "Light statusbar" option accordingly.
 
 ### I can't uninstall Lawnchair!
-Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher first, after that you should be able to uninstall Lawnchair.
+Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher as default first, after that you should be able to uninstall Lawnchair.
 
 ### You guys should implement my awesome idea!
 Nice! Head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and create an 'issue' describing your idea in great detail, we'll make sure to have a look!
