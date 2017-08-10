@@ -9,6 +9,9 @@ Open the settings, go to "Debug" and tap "Restart Lawnchair".
 ### I can't see my statusbar icons!
 Open the settings, go to "Behaviour" and toggle the "Light statusbar" option accordingly.
 
+### How do I hide applications from my app drawer?
+Long-press on the application you want to hide, tap on "Edit" and toggle "Visibility".
+
 ### I can't uninstall Lawnchair!
 Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher as default first, after that you should be able to uninstall Lawnchair.
 
