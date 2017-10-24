@@ -18,10 +18,6 @@ Long-press on the application you want to hide, tap on "Edit" and toggle "Visibi
 ### Why is the weather different from the one on Google Now?
 This depends on which weather provider you have selected. If you use OpenWeatherMap, the difference is normal because Google Now uses weather data from Weather.com. But if you use Google Awareness, then things get tricky, as it updates only if the weather is more than 3 degrees from the previous value.
 
-### Lawnchair doesn't work on Android 8 (oreo)!
-As a workaround, you can try the following:  
-First install version [818](https://github.com/Deletescape-Media/Lawnchair/releases/tag/818) and once you get it running, then you can install the latest Lawnchair version above of it.
-
 ### I can't uninstall Lawnchair!
 Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher as default first, after that you should be able to uninstall Lawnchair.
 
