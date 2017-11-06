@@ -18,4 +18,6 @@ We have a dedicated [off-topic group](https://t.me/lcofftopic), use it. Want to 
 
 6. **Mod decisions are final**
 
+7. **DO NOT ASK FOR ETAs**. Seriously.
+
 Breaking rules will get you a warning, 3 warnings and you get a ban.
