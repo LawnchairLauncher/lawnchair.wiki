@@ -31,3 +31,7 @@ Please keep in mind that these are **test** builds and can be unstable.
 
 ### I found a bug!
 Dang! We'd love to know about it though, so we can fix it! Please head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and check if someone else has already reported the issue you're facing. If not, please create an issue and tell us as much details about the issue as possible.
+
+# Workarounds
+### Lawnchair force closes on Android Oreo 8.1
+Allow Storage permissions for Lawnchair in system settings
