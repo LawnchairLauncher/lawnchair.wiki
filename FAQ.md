@@ -32,7 +32,7 @@ Dang! We'd love to know about it though, so we can fix it! Please head over to [
 ### Why does Lawnchair ask for root? 
 Lawnchair will only, and only ask for root rights for locking your device's screen when any Gesture is set to Sleep and your device is rooted. 
 
-#How do the Action Suggestions work? 
+### How do the Action Suggestions work? 
 Think of the action suggestions as a ‘legacy’ version of Google’s App Actions, predicting what you’re about to do next. Traditionally, App Actions were limited to Android Pie; Action Suggestions, however, bring the functionality to a broader range of devices. (Such running Android Nougat or newer, to be precise.)
 
 It’s worth noting that Action Suggestions aren’t, and never will be, a port of Google’s App Actions. The latter is powered by server-side algorithms; the former — local usage data.
