@@ -29,6 +29,9 @@ To get started with Action Suggestions, visit the app drawer settings. To finali
 ### I can't uninstall Lawnchair!
 Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher as default first, after that you should be able to uninstall Lawnchair.
 
+### Lawnchair keeps crashing, I don't have access to PC and my device is not rooted. How do I grab a logcat?
+Firstly, Lawnchair has an in-built crash stacktrace recorder that saves the logcats in _Documents/Lawnchair_ folder. If the crash recorder doesn't work for you, no problem, we've got you covered. Install the **Scoop** app from [this XDA thread](https://forum.xda-developers.com/android/apps-games/adb-root-scoop-catch-stack-trace-app-t3888798), reproduce the crash and the app will automatically capture a logcat. Paste it to dogbin and share the link on our support Telegram chat, and you're good to go!
+
 ### You guys should implement my awesome idea!
 Nice! Head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and create an 'issue' describing your idea in great detail, we'll make sure to have a look!
 
