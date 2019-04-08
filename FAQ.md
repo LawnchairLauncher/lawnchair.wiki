@@ -4,16 +4,13 @@
 The difference between the releases on the PlayStore and the releases on Telegram/DuckDNS are that the PS version is a release build (this is a slight difference in the format) but the Google Feed integration requires the client app to either be a system app or a debug build. The PlayStore however only allows release builds to be published (for obvious reasons) this requires us to move the feed integration stuff into a second (debug) app which has to be installed from outside the PlayStore.
 
 ### How do I enable blur?
-Open Lawnchair's settings, go to UI and under the "Theme" category, toggle the "Enable blur" option.
+Open Lawnchair's settings, go to "Theme" and enable the toggle next to the "Blur" settings. 
 
 ### I enabled blur but it isn't working!
-Open the settings, go to "Debug" and tap "Restart Lawnchair".
-
-### I can't see my statusbar icons!
-Open the settings, go to "Behaviour" and toggle the "Light statusbar" option accordingly.
+Open the settings, tap on the 3 dots beside the search bar and Restart Lawnchair
 
 ### How do I hide applications from my app drawer?
-Long-press on the application you want to hide, tap on "Edit" and toggle "Visibility".
+Long-press on the application you want to hide, tap on "Preferences" or the small edit icon in the overview popup and select "Hide app"
 
 ### Why is the weather different from the one on Google Now?
 This depends on which weather provider you have selected. If you use OpenWeatherMap, the difference is normal because Google Now uses weather data from Weather.com. But if you use Google Awareness, then things get tricky, as it updates only if the weather is more than 3 degrees from the previous value.
@@ -32,6 +29,16 @@ Please keep in mind that these are **test** builds and can be unstable.
 ### I found a bug!
 Dang! We'd love to know about it though, so we can fix it! Please head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and check if someone else has already reported the issue you're facing. If not, please create an issue and tell us as much details about the issue as possible.
 
-# Workarounds
-### Lawnchair force closes on Android Oreo 8.1
-Allow Storage permissions for Lawnchair in system settings
+### Why does Lawnchair ask for root? 
+Lawnchair will only, and only ask for root rights for locking your device's screen when any Gesture is set to Sleep and your device is rooted. 
+
+#How do the Action Suggestions work? 
+Think of the action suggestions as a ‘legacy’ version of Google’s App Actions, predicting what you’re about to do next. Traditionally, App Actions were limited to Android Pie; Action Suggestions, however, bring the functionality to a broader range of devices. (Such running Android Nougat or newer, to be precise.)
+
+It’s worth noting that Action Suggestions aren’t, and never will be, a port of Google’s App Actions. The latter is powered by server-side algorithms; the former — local usage data.
+
+With that being said, the limitations are clear; while we strive to make App Actions as reliable as possible, there’s only so much that can be achieved with limited data. App Actions can still be enabled on rooted devices.
+
+Being in early development, Action Suggestions are nowhere near perfect: expect bugs and unintended behaviour. We’re working hard on smoothing out the rough edges and your feedback would be greatly appreciated.
+
+To get started with Action Suggestions, visit the app drawer settings. To finalise setup, launch an action or two by tapping and holding a supported app’s icon. Should you run into any issues, don’t hesitate to let us know in either our Telegram chat or in GitHub Issues. 
