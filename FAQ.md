@@ -1,44 +1,105 @@
-# Welcome to the Lawnchair FAQ
+Welcome to the Lawnchair FaQ! Note that this FaQ is related only to the latest version of Lawnchair, because other versions are not supported.
 
-### What is the difference between the releases on the Google Play Store and the ones on Telegram?
-The difference between the releases on the PlayStore and the releases on Telegram/DuckDNS are that the PS version is a release build (this is a slight difference in the format) but the Google Feed integration requires the client app to either be a system app or a debug build. The PlayStore however only allows release builds to be published (for obvious reasons) this requires us to move the feed integration stuff into a second (debug) app which has to be installed from outside the PlayStore.
+## General
+### How to get Lawnchair?
+* [Latest Lawnchair build](https://github.com/LawnchairLauncher/lawnchair/releases)
+* [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (no longer updated)
 
-### How do I enable blur?
-Open Lawnchair's settings, go to "Theme" and enable the toggle next to the "Blur" settings. 
 
-### I enabled blur but it isn't working!
-Open the settings, tap on the 3 dots beside the search bar and Restart Lawnchair
+### What's the lastest version of Lawnchair?
+The lastest version of Lawnchair, that is actively supported is Lawnchair 12.1 Alpha 3.
+
+### What's the difference between the Play Store,  Telegram/Discord, and GitHub releases?
+The Play Store release is basically Lawnchair v2.0, an older implementation of the launcher. On the other hand, the Telegram or Discord releases show the latest version of the launcher, which is Lawnchair 12.1. On GitHub, it also does the same thing but you can also download the development versions too.
+
+### Do you still support the play store version?
+Unfortunately not. The devs no longer support the play store version; any issues about it won't be accepted.
+
+This is presumably to focus development on making Lawnchair 12.1 finished and be similar to Lawnchair v2. Also, maintaining legacy code is very hard for the devs to do.
+
+### Can you return "x" feature from Lawnchair v2?
+Most legacy features that are present in Lawnchair v2 (Play Store version) will be eventually added to Lawnchair v12+. You do not need to request a legacy feature as they are already in our todo list.
+
+### When is the next ETA? Nobody knows, not even the devs. The devs have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why the Lawnchair developer team does not give ETAs. (Estimated Time of Arrival, which means "when is the next version")
+
+## Development versions
+### What are these "debug" or "development" versions?
+The debug versions are basically a "experimental" version of the lastest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very_ unstable, and it updates frequently.
+
+### How do I download the development versions?
+Note: You'll need to have a GitHub account to download the debug apk.
+Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and download the "debug" apk.
+
+### There's a recents menu page, but it is not working? Why?
+By default, the development versions show the recents menu settings. It is international, and won't do anything unless if you have QuickSwitch.
+
+## Common issues
+### How do I get the Google Feed?
+[Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322)
 
 ### How do I hide applications from my app drawer?
-Long-press on the application you want to hide, tap on "Preferences" or the small edit icon in the overview popup and select "Hide app"
+Long-press on the app you want to hide, tap on "Customize" or the pencil, then select "Hide from App Drawer"
 
-### Why does Lawnchair ask for root? 
-Lawnchair will only, and only ask for root rights for locking your device's screen when any Gesture is set to Sleep and your device is rooted. 
+### How do I enable themed icons?
+[Download and install Lawnicons](https://github.com/LawnchairLauncher/lawnicons), then open Lawnchair. Long-press on an empty area, then click "Home Settings". Click "General", then "Icon Pack", then select "Themed Icons". Choose from showing in home screen, app drawer, or both, or don't show at all.
 
-### How do the Action Suggestions work? 
-Think of the action suggestions as a ‘legacy’ version of Google’s App Actions, predicting what you’re about to do next. Traditionally, App Actions were limited to Android Pie; Action Suggestions, however, bring the functionality to a broader range of devices. (Such running Android Nougat or newer, to be precise.)
+### Adding widgets crashes Lawnchair
+This is a common issue, and here's a temporary solution:
+1. Change the default launcher to your system launcher
+2. Open Lawnchair
+3. Add the widget
+4. Re-set Lawnchair as the default launcher.
+Unfortunately, there isn't a fix for this yet.
 
-It’s worth noting that Action Suggestions aren’t, and never will be, a port of Google’s App Actions. The latter is powered by server-side algorithms; the former — local usage data.
+### App shortcuts are gone!
+Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts by searching the app until you see only the app and a list of it's shortcuts.
 
-With that being said, the limitations are clear; while we strive to make App Actions as reliable as possible, there’s only so much that can be achieved with limited data. App Actions can still be enabled on rooted devices.
+## Recents screen
+### Why is the recent screen buggy?
+Unfortunately, it is because the system launcher handles the recents screen. Therefore, if you change the default launcher, weird things can happen, such as:
+* Recents taking too long to open
+* Non-fluid animations
+* Home screen crashes/reflashing
 
-Being in early development, Action Suggestions are nowhere near perfect: expect bugs and unintended behaviour. We’re working hard on smoothing out the rough edges and your feedback would be greatly appreciated.
+The only way to fix this is by having a magisk module called QuickSwitch.
 
-To get started with Action Suggestions, visit the app drawer settings. To finalise setup, launch an action or two by tapping and holding a supported app’s icon. Should you run into any issues, don’t hesitate to let us know in either our Telegram chat or in GitHub Issues. 
+### The app open/close animations look buggy.
+The system launcher also handles these animations. There is nothing that Lawnchair can do about unless if you have QuickSwitch.
 
-### I can't uninstall Lawnchair!
-Android doesn't allow you to uninstall your default launcher. Head into your settings and set a different launcher as default first, after that you should be able to uninstall Lawnchair.
+### What is QuickSwitch???
+[QuickSwitch](https://github.com/skittles9823/QuickSwitch) is a Magisk module that enables third-party launchers (like Lawnchair) to fully integrate with the system. This basically adds support for the recent screen, and fixes many bugs about it.
 
-### Lawnchair keeps crashing, I don't have access to PC and my device is not rooted. How do I grab a logcat?
-Firstly, Lawnchair has an in-built crash stacktrace recorder that saves the logcats in _Documents/Lawnchair_ folder. If the crash recorder doesn't work for you, no problem, we've got you covered. Install the **Scoop** app from [this XDA thread](https://forum.xda-developers.com/android/apps-games/adb-root-scoop-catch-stack-trace-app-t3888798), reproduce the crash and the app will automatically capture a logcat. Paste it to dogbin and share the link on our support Telegram chat, and you're good to go!
+### How to install this?
+Unfortunately, this is outside of the FAQ's scope. Please search it with your favorite search engine.
 
-### You guys should implement my awesome idea!
-Nice! Head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and create an 'issue' describing your idea in great detail, we'll make sure to have a look!
+## General GitHub stuff
+### I have a bug
+Please search the issues before reporting anything. Also be sure to **completely fill up** the issue form, too. Note that the devs only support the lastest version.
 
-### You guys are talking about a newer version of Lawnchair than I currently have, how do I get it?
-If you want, you can install test versions of Lawnchair. We recommend you install Telegram, because this essentially allows you to receive push notifications whenever a new test build is released. You can find the latest test builds in the @lawnchairci Telegram channel.
+### I have a feature request
+While it's okay that you'll submit feature requests, it doesn't mean that the devs will immediately start working on it. They may/may not do your request.
 
-Please keep in mind that these are **test** builds and can be unstable.
+### I want to report a crash
+Fill out the issue form first. On the "Additional Information" section, please provide a crash log.
 
-### I found a bug!
-Dang! We'd love to know about it though, so we can fix it! Please head over to [Github](https://github.com/Deletescape-Media/Lawnchair/issues) and check if someone else has already reported the issue you're facing. If not, please create an issue and tell us as much details about the issue as possible.
+#### Lawnchair v12 Alpha 3+
+For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair crashes, tap the share button and share the file and an explanation of the crash here (#bug-report).
+
+Posting screenshots of crashes does not help.
+
+#### Lawnchair 11 and below
+1. Download and install the Scoop app
+2. Grant permissions to the app using either root or via ADB using the command 
+adb shell pm grant taco.scoop android.permission.READ_LOGS
+
+3. Reproduce the crash
+Copy the stace trace, and paste it to the above section.
+
+NOTE:
+Please attach a small explanation when sending bug reports, as it will help both devs to better understand your issue and help you.
+
+Reporting for V10 and below:
+Please use this method for V10 and below as well, the built in bug report system relies on dogbin, which is not online anymore.
+
+### I want to translate Lawnchair
+You can help translate Lawnchair V11 using [Crowdin](https://lawnchair.crowdin.com/lawnchair).
