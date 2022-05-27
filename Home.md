@@ -2,8 +2,7 @@
 Welcome to the Lawnchair wiki! This wiki is the official information source for all things Lawnchair.
 
 ## Website
-* [Website](https://lawnchair.app) ([preview version](https://lawnchairlauncher.github.io/lawnchair.app))
-** [Downloads](https://lawnchair.app/downloads/)
+* [Website](https://lawnchair.app) ([preview version](https://lawnchairlauncher.github.io/lawnchair.app) | [downloads](https://lawnchair.app/downloads/))
 * [Help Desk](https://lawnchair.freshdesk.com/support/solutions) (outdated)
 * [Wiki](https://github.com/LawnchairLauncher/lawnchair/wiki)
 
