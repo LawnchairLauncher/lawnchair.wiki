@@ -1,10 +1,11 @@
-Welcome to the Lawnchair FaQ! Note that this FaQ is related only to the latest version of Lawnchair, because other versions are not supported.
+Welcome to the Lawnchair FAQ! 
+
+Note that this FAQ is mostly related to the latest version of Lawnchair, because other versions are not supported. Some parts may have instructions for older versions of Lawnchair.
 
 ## General
 ### How to get Lawnchair?
 * [Latest Lawnchair build](https://github.com/LawnchairLauncher/lawnchair/releases)
 * [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (no longer updated)
-
 
 ### What's the lastest version of Lawnchair?
 The lastest version of Lawnchair, that is actively supported is Lawnchair 12.1 Alpha 3.
@@ -20,7 +21,8 @@ This is presumably to focus development on making Lawnchair 12.1 finished and be
 ### Can you return "x" feature from Lawnchair v2?
 Most legacy features that are present in Lawnchair v2 (Play Store version) will be eventually added to Lawnchair v12+. You do not need to request a legacy feature as they are already in our todo list.
 
-### When is the next ETA? Nobody knows, not even the devs. The devs have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why the Lawnchair developer team does not give ETAs. (Estimated Time of Arrival, which means "when is the next version")
+### When is the next ETA?
+Nobody knows, not even the devs. The devs have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why the Lawnchair developer team does not give ETAs. (Estimated Time of Arrival, which means "when is the next version")
 
 ## Development versions
 ### What are these "debug" or "development" versions?
