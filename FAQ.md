@@ -50,6 +50,7 @@ This is a common issue, and here's a temporary solution:
 2. Open Lawnchair
 3. Add the widget
 4. Re-set Lawnchair as the default launcher.
+
 Unfortunately, there isn't a fix for this yet.
 
 ### App shortcuts are gone!
@@ -77,7 +78,9 @@ Unfortunately, this is outside of the FAQ's scope. Please search it with your fa
 
 ## General GitHub stuff
 ### I have a bug
-Please search the issues before reporting anything. Also be sure to **completely fill up** the issue form, too. Note that the devs only support the lastest version.
+Please search the issues before reporting anything. Also be sure to **completely fill up** the issue form, too.
+
+Note that the devs only support the lastest version.
 
 ### I have a feature request
 While it's okay that you'll submit feature requests, it doesn't mean that the devs will immediately start working on it. They may/may not do your request.
