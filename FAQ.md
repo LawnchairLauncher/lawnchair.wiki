@@ -16,28 +16,27 @@ The Play Store release is basically Lawnchair v2.0, an older implementation of t
 ### Do you still support the play store version?
 Unfortunately not. The devs no longer support the play store version; any issues about it won't be accepted.
 
-This is presumably to focus development on making Lawnchair 12.1 finished and be similar to Lawnchair v2. Also, maintaining legacy code is very hard for the devs to do.
+This is done presumably to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is very hard for the devs to do.
 
-### Can you return "x" feature from Lawnchair v2?
-Most legacy features that are present in Lawnchair v2 (Play Store version) will be eventually added to Lawnchair v12+. You do not need to request a legacy feature as they are already in our todo list.
+### Can you return "X" feature from Lawnchair 2?
+Most legacy features that are present in Lawnchair 2 will be eventually added to Lawnchair 12+. You do not need to request a legacy feature as they are already in the dev's todo list.
 
-### When is the next ETA?
+### When is the next E.T.A.?
 Nobody knows, not even the devs. The devs have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why the Lawnchair developer team does not give ETAs. (Estimated Time of Arrival, which means "when is the next version")
 
 ## Development versions
 ### What are these "debug" or "development" versions?
-The debug versions are basically a "experimental" version of the lastest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very_ unstable, and it updates frequently.
+The debug versions are basically a "experimental" version of the lastest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very unstable_, and it also updates frequently.
 
 ### How do I download the development versions?
-Note: You'll need to have a GitHub account to download the debug apk.
-Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and download the "debug" apk.
+Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and click on the the "Debug Apk" file, below "Artifacts". Note that you'll need to have a GitHub account to download the debug apk.
 
 ### There's a recents menu page, but it is not working? Why?
-By default, the development versions show the recents menu settings. It is international, and won't do anything unless if you have QuickSwitch.
+By default, the development versions show the recents menu settings. It is intentional, and won't do anything unless if you have QuickSwitch.
 
 ## Common issues
 ### How do I get the Google Feed?
-[Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322)
+[Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322). For the dev builds, you don't need Lawnfeed installed because those versions use a debug apk (which can access the Google Feed API).
 
 ### How do I hide applications from my app drawer?
 Long-press on the app you want to hide, tap on "Customize" or the pencil, then select "Hide from App Drawer"
@@ -58,7 +57,9 @@ Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts 
 
 ## Recents screen
 ### Why is the recent screen buggy?
-Unfortunately, it is because the system launcher handles the recents screen. Therefore, if you change the default launcher, weird things can happen, such as:
+Unfortunately, it is because the system launcher handles the recents screen. 
+
+Therefore, if you change the default launcher, weird things can happen, such as:
 * Recents taking too long to open
 * Non-fluid animations
 * Home screen crashes/reflashing
@@ -103,5 +104,5 @@ Please attach a small explanation when sending bug reports, as it will help both
 Reporting for V10 and below:
 Please use this method for V10 and below as well, the built in bug report system relies on dogbin, which is not online anymore.
 
-### I want to translate Lawnchair
+### I want to help translate Lawnchair
 You can help translate Lawnchair V11 using [Crowdin](https://lawnchair.crowdin.com/lawnchair).
