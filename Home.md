@@ -1,5 +1,6 @@
-# Welcome to the Official Lawnchair wiki
-Welcome to the Lawnchair wiki! This wiki is the official information source for all things Lawnchair.
+# Welcome to the Official Lawnchair Wiki
+
+This wiki is the official information source for all things Lawnchair.
 
 ## Website
 * [Website](https://lawnchair.app) ([preview version](https://lawnchairlauncher.github.io/lawnchair.app) | [downloads](https://lawnchair.app/downloads/))
