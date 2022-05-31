@@ -8,9 +8,9 @@ This wiki is the official information source for all things Lawnchair.
 * **Wiki** (you are here now)
 
 ## Download
-* [Lawnchair][https://github.com/lawnchairlauncher/lawnchair/releases]
-* [Lawnfeed][https://github.com/lawnchairlauncher/lawnfeed/releases]
-* [Lawnicons][https://github.com/lawnchairlauncher/lawnicons/releases]
+* [Lawnchair](https://github.com/lawnchairlauncher/lawnchair/releases)
+* [Lawnfeed](https://github.com/lawnchairlauncher/lawnfeed/releases)
+* [Lawnicons](https://github.com/lawnchairlauncher/lawnicons/releases)
 
 ## Social Media
 * [Telegram](https://t.me/s/lawnchair)
