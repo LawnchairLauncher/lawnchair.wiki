@@ -13,10 +13,13 @@ This wiki is the official information source for all things Lawnchair.
 * [Lawnicons](https://github.com/lawnchairlauncher/lawnicons/releases)
 
 ## Social Media
+Sorted from the most active to the least active.
 * [Telegram](https://t.me/s/lawnchair)
-* [Twitter](https://twitter.com/lawnchairapp)
 * [Discord](https://discord.gg/3x8qNWxgGZ)
+* [Twitter](https://twitter.com/lawnchairapp)
 * [XDA Thread](https://forum.xda-developers.com/t/lawnchair-customizable-pixel-launcher.3627137/)
+* [Facebook](https://www.facebook.com/lawnchairapp/)
+* [Instagram](https://www.instagram.com/lawnchairapp/)
 
 ## Contributing
 You are welcome to contribute to this wiki, by adding pages and such. Click the "edit" button to start!
