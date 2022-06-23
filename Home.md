@@ -24,7 +24,7 @@ Sorted from the most active to the least active.
 You are welcome to contribute to this wiki, by adding pages and information. Click the "edit" button to start!
 
 Here are some of the things that you can do:
-* Update the [FAQ][(https://github.com/LawnchairLauncher/lawnchair/wiki/FAQ) page
+* Update the [FAQ](https://github.com/LawnchairLauncher/lawnchair/wiki/FAQ) page
 * Add more information about Lawnchair's features, preferably on another page
 * Document how to use the APIs/code used in Lawnchair
 * (Expand this list)
