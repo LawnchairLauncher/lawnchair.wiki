@@ -8,31 +8,33 @@ Note that this FAQ is mostly related to the latest version of Lawnchair, because
 * [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (no longer updated)
 
 ### What's the lastest version of Lawnchair?
-The lastest version of Lawnchair, that is actively supported is Lawnchair 12.1 Alpha 3.
+The lastest version of Lawnchair that is actively supported is Lawnchair 12.1 Alpha 4.
 
-### What's the difference between the Play Store,  Telegram/Discord, and GitHub releases?
-The Play Store release is basically Lawnchair v2.0, an older implementation of the launcher. On the other hand, the Telegram or Discord releases show the latest version of the launcher, which is Lawnchair 12.1. On GitHub, it also does the same thing but you can also download the development versions too.
+### What's the difference between the Play Store, Telegram/Discord, and GitHub releases?
+* Play Store relase: Has Lawnchair v2, which is an older implementation of the launcher.
+* Telegram or Discord: Shows the latest versions of Lawnchair 12.1
+* GitHub: Same as above and you can also download the development versions too.
 
-### Do you still support the play store version?
-Unfortunately not. The devs no longer support the play store version; any issues about it won't be accepted.
+### Do you still support the Play Store version?
+Unfortunately not. We no longer support the play store version; any issues about it won't be accepted.
 
-This is done presumably to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is very hard for the devs to do.
+This is done to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is  not really a focus of the developers.
 
 ### Can you return "X" feature from Lawnchair 2?
 Most legacy features that are present in Lawnchair 2 will be eventually added to Lawnchair 12+. You do not need to request a legacy feature as they are already in the dev's todo list.
 
-### When is the next E.T.A.?
-Nobody knows, not even the devs. The devs have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why the Lawnchair developer team does not give ETAs. (Estimated Time of Arrival, which means "when is the next version")
+### When is the next ETA?
+Nobody knows, not even us developers. We have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why we don't give ETAs. (In case you were wondering, ETA means Estimated Time of Arrival, which means "when is the next version")
 
 ## Development versions
 ### What are these "debug" or "development" versions?
 The debug versions are basically a "experimental" version of the lastest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very unstable_, and it also updates frequently.
 
 ### How do I download the development versions?
-Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and click on the the "Debug Apk" file, below "Artifacts". Note that you'll need to have a GitHub account to download the debug apk.
+Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and click on the the "Debug Apk" file, below "Artifacts". Note that you'll need to have a GitHub account to download the Debug Apk.
 
 ### There's a recents menu page, but it is not working? Why?
-By default, the development versions show the recents menu settings. It is intentional, and won't do anything unless if you have QuickSwitch.
+By default, the development versions show the recents menu settings. Don't worr, it won't do anything unless if you have QuickSwitch.
 
 ## Common issues
 ### How do I get the Google Feed?
