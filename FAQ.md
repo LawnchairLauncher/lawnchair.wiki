@@ -40,11 +40,17 @@ By default, the development versions show the recents menu settings. Don't worr,
 ### How do I get the Google Feed?
 [Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322). For the dev builds, you don't need Lawnfeed installed because those versions use a debug apk (which can access the Google Feed API).
 
+### Lawnfeed does not work!!!
+Try these steps:
+* Turn on/off the Feed toggle in Home Settings > General
+* Force-stopping Google and Lawnfeed, and restarting Lawnchair
+* Restarting your device
+* Prevent Lawnfeed from sleeping (see Dontkillmyapp.com)
+
+If it still doesn't work, try waiting. The issue sometimes fixes itself over time.
+
 ### How do I hide applications from my app drawer?
 Long-press on the app you want to hide, tap on "Customize" or the pencil, then select "Hide from App Drawer"
-
-### How do I enable themed icons?
-[Download and install Lawnicons](https://github.com/LawnchairLauncher/lawnicons), then open Lawnchair. Long-press on an empty area, then click "Home Settings". Click "General", then "Icon Pack", then select "Themed Icons". Choose from showing in home screen, app drawer, or both, or don't show at all.
 
 ### Adding widgets crashes Lawnchair
 This is a common issue, and here's a temporary solution:
@@ -57,6 +63,29 @@ Unfortunately, there isn't a fix for this yet.
 
 ### App shortcuts are gone!
 Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts by searching the app until you see only the app and a list of it's shortcuts.
+
+### How can I set the font to Google Sans?
+Google Sans is a proprietary font and we are not allowed to add it. You can still search the web for the Google Sans font download, and set a custom font in Home Settings > General > Font > Add a new font.
+
+### On-device search does not work (for rooted devices)
+Try uninstalling all updates of Android System Intelligence. This shoud usually fix the issue.
+
+## Themed Icons
+### Where can I download Lawnicons?
+You can download Lawnicons in either [the website](https://lawnchair.app) or [the GitHub repo](https://github.com/LawnchairLauncher/lawnicons).
+
+### How do I enable themed icons?
+Once you have Lawnicons (or another compatible app), go to Home Settings > General > Icon Style > Themed Icons. Then choose from showing it in the Home Screen, Home Screen & App Drawer, or not showing it at all.
+
+### My themed icons look kinda weird. Is there any way to fix this?
+Disable force dark on Lawnchair on your phone settings.
+
+### Are there any versions of Lawnicons with better icons or something similar?
+You can either use:
+* [Rkicons](https://github.com/RadekBledowski/rkicons) (a style similar to the legacy development versions of Lawnicons)
+* ![https://github.com/SARRAF-5757/Saricons](Saricons) (a popular Lawnicons alternative in the discord server)
+
+Note that you must uninstall the original Lawnicons to be able to install this app.
 
 ## Recents screen
 ### Why is the recent screen buggy?
@@ -72,6 +101,11 @@ The only way to fix this is by having a magisk module called QuickSwitch.
 ### The app open/close animations look buggy.
 The system launcher also handles these animations. There is nothing that Lawnchair can do about unless if you have QuickSwitch.
 
+### Where's the "select" feature of the recents screen?
+Because the Select feature from the Pixel Launcher is hard to port (we have tried and failed), we replaced the select functionality with the Google Lens button (which allows for the same functionality + other benefits of lens).
+
+Be sure to have the Lens app installed alongside the Google app, then restart Lawnchair to enable this feature.
+
 ### What is QuickSwitch???
 [QuickSwitch](https://github.com/skittles9823/QuickSwitch) is a Magisk module that enables third-party launchers (like Lawnchair) to fully integrate with the system. This basically adds support for the recent screen, and fixes many bugs about it.
 
@@ -80,25 +114,21 @@ Unfortunately, this is outside of the FAQ's scope. Please search it with your fa
 
 ## General GitHub stuff
 ### I have a bug
-Please search the issues before reporting anything. Also be sure to **completely fill up** the issue form, too.
+If you want to report a bug, follow the instructions in [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+).
 
-Note that the devs only support the lastest version.
-
-### I have a feature request
-While it's okay that you'll submit feature requests, it doesn't mean that the devs will immediately start working on it. They may/may not do your request.
+### I want to request a feature
+To request a feature to be added, do so in [the feature request form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=feature%2Cenhancement&template=feature_request.yaml&title=%5BFEATURE%5D+).
 
 ### I want to report a crash
-Fill out the issue form first. On the "Additional Information" section, please provide a crash log.
+Use [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+) to report a crash. On the "Additional Information" section, please provide a crash log. Details on how to get one are listed below.
 
 #### Lawnchair v12 Alpha 3+
-For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair crashes, tap the share button and share the file and an explanation of the crash here (#bug-report).
-
-Posting screenshots of crashes does not help.
+For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair crashes, tap the share button and share the file. A link will be added to your clipboard. Add the link in the "Additional Information" section, as stated above.
 
 #### Lawnchair 11 and below
 1. Download and install the Scoop app
 2. Grant permissions to the app using either root or via ADB using the command 
-adb shell pm grant taco.scoop android.permission.READ_LOGS
+`adb shell pm grant taco.scoop android.permission.READ_LOGS`
 
 3. Reproduce the crash
 Copy the stace trace, and paste it to the above section.
@@ -110,4 +140,4 @@ Reporting for V10 and below:
 Please use this method for V10 and below as well, the built in bug report system relies on dogbin, which is not online anymore.
 
 ### I want to help translate Lawnchair
-You can help translate Lawnchair V11 using [Crowdin](https://lawnchair.crowdin.com/lawnchair).
+You can help translate Lawnchair using [Crowdin](https://lawnchair.crowdin.com/lawnchair).
