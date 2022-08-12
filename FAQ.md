@@ -5,13 +5,13 @@ Note that this FAQ is mostly related to the latest version of Lawnchair, because
 ## General
 ### How to get Lawnchair?
 * [Latest Lawnchair build](https://github.com/LawnchairLauncher/lawnchair/releases)
-* [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (no longer updated)
+* [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (unsupported)
 
 ### What's the lastest version of Lawnchair?
 The lastest version of Lawnchair that is actively supported is Lawnchair 12.1 Alpha 4.
 
 ### What's the difference between the Play Store, Telegram/Discord, and GitHub releases?
-* Play Store relase: Has Lawnchair v2, which is an older implementation of the launcher.
+* Play Store release: Has Lawnchair v2, which is an older implementation of the launcher.
 * Telegram or Discord: Shows the latest versions of Lawnchair 12.1
 * GitHub: Same as above and you can also download the development versions too.
 
@@ -68,7 +68,7 @@ Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts 
 Google Sans is a proprietary font and we are not allowed to add it. You can still search the web for the Google Sans font download, and set a custom font in Home Settings > General > Font > Add a new font.
 
 ### On-device search does not work (for rooted devices)
-Try uninstalling all updates of Android System Intelligence. This shoud usually fix the issue.
+Try uninstalling all updates of Android System Intelligence. This should usually fix the issue.
 
 ## Themed Icons
 ### Where can I download Lawnicons?
