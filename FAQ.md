@@ -8,7 +8,7 @@ Note that this FAQ is mostly related to the latest version of Lawnchair, because
 * [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (unsupported)
 
 ### What's the lastest version of Lawnchair?
-The lastest version of Lawnchair that is actively supported is Lawnchair 12.1 Alpha 4.
+The lastest version of Lawnchair that is actively supported is **Lawnchair 12.1 Alpha 4**.
 
 ### What's the difference between the Play Store, Telegram/Discord, and GitHub releases?
 * Play Store release: Has Lawnchair v2, which is an older implementation of the launcher.
@@ -37,7 +37,7 @@ Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions),
 By default, the development versions show the recents menu settings. Don't worr, it won't do anything unless if you have QuickSwitch.
 
 ## Common issues
-### How do I get the Google Feed?
+### How do I get the Google Feed (Discover)?
 [Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322). For the dev builds, you don't need Lawnfeed installed because those versions use a debug apk (which can access the Google Feed API).
 
 ### Lawnfeed does not work!!!
@@ -47,16 +47,18 @@ Try these steps:
 * Restarting your device
 * Prevent Lawnfeed from sleeping (see Dontkillmyapp.com)
 
-If it still doesn't work, try waiting. The issue sometimes fixes itself over time.
+If it still doesn't work, try waiting. The issue sometimes fixes itself over time
+
+Also note that if you keep switching launchers frequently (with Feed intergration), you'll have these issues too. We can't fully fix it since we can't control what feed apps can access the Feed.
 
 ### How do I hide applications from my app drawer?
 Long-press on the app you want to hide, tap on "Customize" or the pencil, then select "Hide from App Drawer"
 
 ### Adding widgets crashes Lawnchair
-This is a common issue, and here's a temporary solution:
-1. Change the default launcher to your system launcher
-2. Open Lawnchair
-3. Add the widget
+This is a common issue (especially when the widget has a settings screen), and here's a temporary solution:
+1. Change the default launcher to your system launcher.
+2. Open Lawnchair.
+3. Add the widget.
 4. Re-set Lawnchair as the default launcher.
 
 Unfortunately, there isn't a fix for this yet.
@@ -67,8 +69,11 @@ Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts 
 ### How can I set the font to Google Sans?
 Google Sans is a proprietary font and we are not allowed to add it. You can still search the web for the Google Sans font download, and set a custom font in Home Settings > General > Font > Add a new font.
 
-### On-device search does not work (for rooted devices)
+### On my rooted device, on-device search does not work.
 Try uninstalling all updates of Android System Intelligence. This should usually fix the issue.
+
+### On Android 13+, I can't notification access/accessibility/etc due to a popup saying "Restricted settings".
+To enable restricted settings on Android 13+, head to Home Settings > Click the 3 dots in the top > App Info. After that, click the 3 dots in the top then press "Allow restricted settings". Once that's done you should be able to enable Accessibility, Notification access, and anything else that was restricted.
 
 ## Themed Icons
 ### Where can I download Lawnicons?
@@ -82,8 +87,9 @@ Disable force dark on Lawnchair on your phone settings.
 
 ### Are there any versions of Lawnicons with better icons or something similar?
 You can either use:
+* [Lawnicons development versions ](https://github.com/LawnchairLauncher/lawnicons#download) (version of Lawnicons with more icons but is not ready for a full release)
 * [Rkicons](https://github.com/RadekBledowski/rkicons) (a style similar to the legacy development versions of Lawnicons)
-* ![https://github.com/SARRAF-5757/Saricons](Saricons) (a popular Lawnicons alternative in the discord server)
+* [Saricons](https://github.com/SARRAF-5757/Saricons) (a popular Lawnicons alternative in the discord server)
 
 Note that you must uninstall the original Lawnicons to be able to install this app.
 
