@@ -7,8 +7,8 @@ Note that this FAQ is mostly related to the latest version of Lawnchair, because
 * [Latest Lawnchair build](https://github.com/LawnchairLauncher/lawnchair/releases)
 * [Play Store version](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) (unsupported)
 
-### What's the lastest version of Lawnchair?
-The lastest version of Lawnchair that is actively supported is **Lawnchair 12.1 Alpha 4**.
+### What's the latest version of Lawnchair?
+The latest version of Lawnchair that is actively supported is **Lawnchair 12.1 Alpha 4**.
 
 ### What's the difference between the Play Store, Telegram/Discord, and GitHub releases?
 * Play Store release: Has Lawnchair v2, which is an older implementation of the launcher.
@@ -18,27 +18,27 @@ The lastest version of Lawnchair that is actively supported is **Lawnchair 12.1 
 ### Do you still support the Play Store version?
 Unfortunately not. We no longer support the play store version; any issues about it won't be accepted.
 
-This is done to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is  not really a focus of the developers.
+This is done to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is not really a focus of the developers.
 
-### Can you return "X" feature from Lawnchair 2?
-Most legacy features that are present in Lawnchair 2 will be eventually added to Lawnchair 12+. You do not need to request a legacy feature as they are already in the dev's todo list.
+### Can you return a feature from Lawnchair 2?
+Most legacy features that are present in Lawnchair 2 will be eventually added to Lawnchair 12+. You do not need to request a legacy feature as they are already in the dev's to-do list.
 
 ### When is the next ETA?
 Nobody knows, not even us developers. We have other hobbies and jobs, or even school, and cannot full-time code to meet a deadline. That's why we don't give ETAs. (In case you were wondering, ETA means Estimated Time of Arrival, which means "when is the next version")
 
 ## Development versions
 ### What are these "debug" or "development" versions?
-The debug versions are basically a "experimental" version of the lastest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very unstable_, and it also updates frequently.
+The debug versions are basically an "experimental" version of the latest version of Lawnchair. It has the newest features, may fix some bugs, and more. But keep in mind that it is _very unstable_, and it also updates frequently.
 
 ### How do I download the development versions?
-Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the lastest workflow run, and scroll down and click on the the "Debug Apk" file, below "Artifacts". Note that you'll need to have a GitHub account to download the Debug Apk.
+Go to the [Actions tab](https://github.com/LawnchairLauncher/lawnchair/actions), select the latest workflow run, and scroll down and click on the "Debug Apk" file, below "Artifacts". Note that you'll need to have a GitHub account to download the Debug Apk.
 
-### There's a recents menu page, but it is not working? Why?
-By default, the development versions show the recents menu settings. Don't worr, it won't do anything unless if you have QuickSwitch.
+### There's a Recents menu page, but it is not working. Why?
+By default, the development versions show the Recents menu settings. Don't worry, it won't do anything unless if you have QuickSwitch.
 
 ## Common issues
 ### How do I get the Google Feed (Discover)?
-[Download Lawnfeed 3](https://lawnchair.app) in here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322). For the dev builds, you don't need Lawnfeed installed because those versions use a debug apk (which can access the Google Feed API).
+[Download Lawnfeed 3](https://lawnchair.app) here. Note that it only works for Lawnchair 11+. For Lawnchair 9/10, see [Lawnfeed 2](https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=865322). For the dev builds, you don't need Lawnfeed installed because those versions use a Debug Apk (which can access the Google Feed API).
 
 ### Lawnfeed does not work!!!
 Try these steps:
@@ -49,12 +49,12 @@ Try these steps:
 
 If it still doesn't work, try waiting. The issue sometimes fixes itself over time
 
-Also note that if you keep switching launchers frequently (with Feed intergration), you'll have these issues too. We can't fully fix it since we can't control what feed apps can access the Feed.
+Also note that if you keep switching launchers frequently (with Feed integration), you'll have these issues too. We can't fully fix it since we can't control what feed apps can access the Feed.
 
 ### How do I hide applications from my app drawer?
 Long-press on the app you want to hide, tap on "Customize" or the pencil, then select "Hide from App Drawer"
 
-### Adding widgets crashes Lawnchair
+### Adding widgets makes Lawnchair crash
 This is a common issue (especially when the widget has a settings screen), and here's a temporary solution:
 1. Change the default launcher to your system launcher.
 2. Open Lawnchair.
@@ -69,7 +69,7 @@ Unfortunately, this bug hasn't been fixed yet. You can still view app shortcuts 
 ### How can I set the font to Google Sans?
 Google Sans is a proprietary font and we are not allowed to add it. You can still search the web for the Google Sans font download, and set a custom font in Home Settings > General > Font > Add a new font.
 
-### On my rooted device, on-device search does not work.
+### On my rooted device, the on-device search feature does not work.
 Try uninstalling all updates of Android System Intelligence. This should usually fix the issue.
 
 ### On Android 13+, I can't notification access/accessibility/etc due to a popup saying "Restricted settings".
@@ -77,12 +77,12 @@ To enable restricted settings on Android 13+, head to Home Settings > Click the 
 
 ## Themed Icons
 ### Where can I download Lawnicons?
-You can download Lawnicons in either [the website](https://lawnchair.app) or [the GitHub repo](https://github.com/LawnchairLauncher/lawnicons).
+You can download Lawnicons on either [the website](https://lawnchair.app) or [the GitHub repo](https://github.com/LawnchairLauncher/lawnicons).
 
 ### How do I enable themed icons?
 Once you have Lawnicons (or another compatible app), go to Home Settings > General > Icon Style > Themed Icons. Then choose from showing it in the Home Screen, Home Screen & App Drawer, or not showing it at all.
 
-### My themed icons look kinda weird. Is there any way to fix this?
+### My themed icons look quite weird. Is there any way to fix this?
 Disable force dark on Lawnchair on your phone settings.
 
 ### Are there any versions of Lawnicons with better icons or something similar?
@@ -95,30 +95,27 @@ Note that you must uninstall the original Lawnicons to be able to install this a
 
 ## Recents screen
 ### Why is the recent screen buggy?
-Unfortunately, it is because the system launcher handles the recents screen. 
+Unfortunately, it is because the system launcher handles the Recents screen. 
 
 Therefore, if you change the default launcher, weird things can happen, such as:
 * Recents taking too long to open
 * Non-fluid animations
 * Home screen crashes/reflashing
 
-The only way to fix this is by having a magisk module called QuickSwitch.
+The only way to fix this is by having a Magisk module called QuickSwitch.
 
 ### The app open/close animations look buggy.
-The system launcher also handles these animations. There is nothing that Lawnchair can do about unless if you have QuickSwitch.
+The system launcher also handles these animations. There is nothing that Lawnchair can do about it unless if you have QuickSwitch.
 
-### Where's the "select" feature of the recents screen?
-Because the Select feature from the Pixel Launcher is hard to port (we have tried and failed), we replaced the select functionality with the Google Lens button (which allows for the same functionality + other benefits of lens).
+### Where's the "select" feature of the Recents screen?
+Because the Select feature from the Pixel Launcher is hard to port (we have tried and failed), we replaced the select functionality with the Google Lens button (which allows for the same functionality + other benefits of Lens).
 
 Be sure to have the Lens app installed alongside the Google app, then restart Lawnchair to enable this feature.
 
 ### What is QuickSwitch???
-[QuickSwitch](https://github.com/skittles9823/QuickSwitch) is a Magisk module that enables third-party launchers (like Lawnchair) to fully integrate with the system. This basically adds support for the recent screen, and fixes many bugs about it.
+[QuickSwitch](https://github.com/skittles9823/QuickSwitch) is a Magisk module that enables third-party launchers (like Lawnchair) to access the Recents (QuickStep) APIs, therefore allowing support for Recents customization and more features.
 
-### How to install this?
-Unfortunately, this is outside of the FAQ's scope. Please search it with your favorite search engine.
-
-## General GitHub stuff
+## Feedback and contributing
 ### I have a bug
 If you want to report a bug, follow the instructions in [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+).
 
@@ -126,7 +123,7 @@ If you want to report a bug, follow the instructions in [the bug report form](ht
 To request a feature to be added, do so in [the feature request form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=feature%2Cenhancement&template=feature_request.yaml&title=%5BFEATURE%5D+).
 
 ### I want to report a crash
-Use [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+) to report a crash. On the "Additional Information" section, please provide a crash log. Details on how to get one are listed below.
+Use [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+) to report a crash. In the "Additional Information" section, please provide a crash log. Details on how to get one are listed below.
 
 #### Lawnchair v12 Alpha 3+
 For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair crashes, tap the share button and share the file. A link will be added to your clipboard. Add the link in the "Additional Information" section, as stated above.
@@ -137,13 +134,13 @@ For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair cra
 `adb shell pm grant taco.scoop android.permission.READ_LOGS`
 
 3. Reproduce the crash
-Copy the stace trace, and paste it to the above section.
+Copy the stack trace, and paste it to the above section.
 
 NOTE:
-Please attach a small explanation when sending bug reports, as it will help both devs to better understand your issue and help you.
+Please attach a short explanation when sending bug reports, as it will help both devs to understand your issue better and help you.
 
 Reporting for V10 and below:
-Please use this method for V10 and below as well, the built in bug report system relies on dogbin, which is not online anymore.
+Please use this method for V10 and below as well, the built-in bug report system relies on dogbin, which is not online anymore.
 
 ### I want to help translate Lawnchair
 You can help translate Lawnchair using [Crowdin](https://lawnchair.crowdin.com/lawnchair).
