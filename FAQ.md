@@ -43,7 +43,7 @@ For Lawnchair 11 and above, download [Lawnfeed 3](https://lawnchair.app) first. 
 
 To enable the Google Feed, go to Home Settings > Home Screen > Enable Feed toggle
 
-### LaWnFeEd dOeS NoT WoRk!!!
+### Lawnfeed does not work!!!
 You can try the below steps to fix your issue:
 * Turn on/off the Feed toggle in Home Settings > General
 * Force-stopping Google and Lawnfeed, and restarting Lawnchair
@@ -132,7 +132,7 @@ To request a feature to be added, do so in [the feature request form](https://gi
 Use [the bug report form](https://github.com/LawnchairLauncher/lawnchair/issues/new?assignees=&labels=bug&template=bug_report.yaml&title=%5BBUG%5D+) to report a crash. In the "Additional Information" section, please provide a crash log. Details on how to get one are listed below.
 
 #### Lawnchair v12 Alpha 3+
-For Lawnchair V12 alpha 3 and up, you will get a notification once Lawnchair crashes, tap the share button and share the file. A link will be added to your clipboard. Add the link in the "Additional Information" section, as stated above.
+For Lawnchair V12 alpha 3 and up, you will get a notification when Lawnchair crashes, tap the share button and share the file. A link will be added to your clipboard. Add the link in the "Additional Information" section, as stated above.
 
 #### Lawnchair 11 and below
 1. Download and install the Scoop app
