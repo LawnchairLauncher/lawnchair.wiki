@@ -43,7 +43,7 @@ For Lawnchair 11 and above, download [Lawnfeed 3](https://lawnchair.app) first. 
 
 To enable the Google Feed, go to Home Settings > Home Screen > Enable Feed toggle
 
-### Lawnfeed does not work!!!
+### LaWnFeEd dOeS NoT WoRk!!!
 You can try the below steps to fix your issue:
 * Turn on/off the Feed toggle in Home Settings > General
 * Force-stopping Google and Lawnfeed, and restarting Lawnchair
@@ -116,7 +116,7 @@ Be sure to have the Lens app installed alongside the Google app, then restart La
 ### What is QuickSwitch???
 [QuickSwitch](https://github.com/skittles9823/QuickSwitch) is a Magisk module that enables third-party launchers (like Lawnchair) to access the Recents (QuickStep) APIs, therefore allowing support for Recents customization and more features.
 
-### I'm experiencing lang after I set Lawnchair as a QuickStep provider. What do I dO?
+### I'm experiencing lag after I set Lawnchair as a QuickStep provider. What do I do?
 If you're experiencing jank/lag after setting a Recents provider you need to disable Magisk hide on `com.google.android.gms`. This is a Magisk issue, it happens with all modules that use overlays in `/product` and `/vendor`.
 
 If you still wish to pass CTS, make sure to keep `com.google.android.gms.unstable` hidden
