@@ -1,3 +1,6 @@
+**Note: We now have a FAQ section on the website, which can be visited here: https://lawnchair.app/faq.** Changes from this file will be moved eventually to the FAQ section on the website.
+
+
 Welcome to the Lawnchair FAQ! This page provides answers to frequently asked questions about Lawnchair. Note that this FAQ is mostly related to the latest version of Lawnchair, because other versions are not supported. Some parts may have instructions for older versions of Lawnchair.
 
 ## General
