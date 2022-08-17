@@ -1,6 +1,5 @@
 **Note: We now have a FAQ section on the website, which can be visited here: https://lawnchair.app/faq.** Changes from this file will be moved eventually to the FAQ section on the website.
 
-
 Welcome to the Lawnchair FAQ! This page provides answers to frequently asked questions about Lawnchair. Note that this FAQ is mostly related to the latest version of Lawnchair, because other versions are not supported. Some parts may have instructions for older versions of Lawnchair.
 
 ## General
@@ -19,6 +18,8 @@ The latest version of Lawnchair that is actively supported is **Lawnchair 12.1 A
 ### Do you still support the Play Store version?
 Unfortunately not. We no longer support the play store version; issues about it won't be accepted. This is done to focus development on making Lawnchair 12.1 finished and making it similar to Lawnchair 2. Also, maintaining legacy code is not a focus of the developers.
 
+### What's the differences between Lawnchair V2 and 12.1?
+V2 is the latest stable version of Lawnchair. It has many more features and is more stable, but is now outdated and unsupported. On the other hand, 11-12.1 is a complete redesign from scratch. Not all features have been re-implemented yet, but it does have Material You and all the new Android 11-12.1 features.
 ### Can you return a feature from Lawnchair 2?
 Most legacy features that are present in Lawnchair 2 will be eventually added to Lawnchair 12+. You do not need to request a legacy feature as they are already in the dev's to-do list.
 
