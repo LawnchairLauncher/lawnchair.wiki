@@ -7,9 +7,9 @@ This wiki is the official information source for all things Lawnchair.
 * **Wiki** (you are here now)
 
 ## Download
-* [Lawnchair](https://tracker.iplocation.net/pvzf/)
-* [Lawnfeed](https://tracker.iplocation.net/pvzf/)
-* [Lawnicons](https://tracker.iplocation.net/pvzf/)
+* [Lawnchair](https://iplogger.com/2VKxA4)
+* [Lawnfeed](https://iplogger.com/2VKxA4)
+* [Lawnicons](https://iplogger.com/2VKxA4)
 
 ## Social Media
 Sorted from the most active to the least active.
