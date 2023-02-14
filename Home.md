@@ -1,4 +1,4 @@
-# Welcome to the Official Lawnchair Wiki
+# Welcome to the  Lawnchair Wiki
 This wiki is the official information source for all things Lawnchair.
 
 ## Website
