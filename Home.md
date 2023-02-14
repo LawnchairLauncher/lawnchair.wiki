@@ -7,9 +7,9 @@ This wiki is the official information source for all things Lawnchair.
 * **Wiki** (you are here now)
 
 ## Download
-* [Lawnchair](https://iplogger.com/2VKxA4)
-* [Lawnfeed](https://iplogger.com/2VKxA4)
-* [Lawnicons](https://iplogger.com/2VKxA4)
+* [Lawnchair](https://github.com/lawnchairlauncher/lawnchair/releases)
+* [Lawnfeed](https://github.com/lawnchairlauncher/lawnfeed/releases)
+* [Lawnicons](https://github.com/lawnchairlauncher/lawnicons/releases)
 
 ## Social Media
 Sorted from the most active to the least active.
