@@ -1,17 +1,17 @@
-# Welcome to the  Lawnchair Wiki
-This wiki is the official information source for all things Lawnchair.
+# Welcome to the Lawnchair Wiki
+The Lawnchair wiki is the official information source for all things Lawnchair. The documentation here is only for the *Lawnchair Launcher* project; any other related information will probably be located in another repository.
 
-## Website
+## Miscellaneous links
+### Website
 * [Website](https://lawnchair.app) ([preview version](https://lawnchairlauncher.github.io/lawnchair.app) | [downloads](https://lawnchair.app/downloads/))
-* [Help Desk](https://lawnchair.freshdesk.com/support/solutions) (outdated, see [FAQ](https://github.com/LawnchairLauncher/lawnchair/wiki/FAQ) instead)
 * **Wiki** (you are here now)
 
-## Download
+### Download
 * [Lawnchair](https://github.com/lawnchairlauncher/lawnchair/releases)
 * [Lawnfeed](https://github.com/lawnchairlauncher/lawnfeed/releases)
 * [Lawnicons](https://github.com/lawnchairlauncher/lawnicons/releases)
 
-## Social Media
+### Social Media
 Sorted from the most active to the least active.
 * [Telegram](https://t.me/s/lawnchair) (see also [the rules and related information](https://github.com/LawnchairLauncher/lawnchair/wiki/Telegram-rules,-groups-and-channels))
 * [Discord](https://discord.gg/3x8qNWxgGZ)
