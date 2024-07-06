@@ -1,9 +1,15 @@
-# Welcome to the Lawnchair Wiki
-The Lawnchair wiki is the official information source for all things Lawnchair. The documentation here is only for the *Lawnchair Launcher* project; any other related information will probably be located in another repository.
+# Welcome to the Lawnchair Development Wiki
+The Lawnchair wiki is the official information source for all things relating to the development of Lawnchair. The documentation here is only for the *Lawnchair Launcher* project; any other related information will probably be located in another repository.
 
-## Miscellaneous links
+> [!TIP]
+> Not a developer and want to visit Lawnchair's links? See [the section below](#non-development_related_links).
+
+## Contributing 
+If you have any questions or issues with the wiki, please file an issue relating to your query.
+
+## Non-development related links
 ### Website
-* [Website](https://lawnchair.app) ([preview version](https://lawnchairlauncher.github.io/lawnchair.app) | [downloads](https://lawnchair.app/downloads/))
+* [Website](https://lawnchair.app)
 * **Wiki** (you are here now)
 
 ### Download
@@ -19,12 +25,3 @@ Sorted from the most active to the least active.
 * [XDA Thread](https://forum.xda-developers.com/t/lawnchair-customizable-pixel-launcher.3627137/)
 * [Facebook](https://www.facebook.com/lawnchairapp/)
 * [Instagram](https://www.instagram.com/lawnchairapp/)
-
-## Contributing
-You are welcome to contribute to this wiki, by adding pages and information. Click the "edit" button to start!
-
-Here are some of the things that you can do:
-* Update the [FAQ](https://github.com/LawnchairLauncher/lawnchair/wiki/FAQ) page
-* Add more information about Lawnchair's features, preferably on another page
-* Document how to use the APIs/code used in Lawnchair
-* (Expand this list)
