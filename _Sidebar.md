@@ -1,2 +1,1 @@
 * [Home](Home)
-* [FAQ](FAQ)
