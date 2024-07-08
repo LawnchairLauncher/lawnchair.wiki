@@ -2,10 +2,13 @@
 The Lawnchair wiki is the official information source for all things relating to the development of Lawnchair. The documentation here is only for the *Lawnchair Launcher* project; any other related information will probably be located in another repository.
 
 > [!TIP]
-> Not a developer and want to visit Lawnchair's links? See [the section below](#non-development_related_links).
+> Not a developer and want to visit Lawnchair's links? See [the section below](#non-development-related-links).
 
-## Contributing 
-If you have any questions or issues with the wiki, please file an issue relating to your query.
+## Getting started
+Please read [CONTRUBTING.md](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/CONTRIBUTING.md) for general contributing tips. Please also looks
+
+## Wiki feedback
+Questions? Comments? Create an issue on GitHub.
 
 ## Non-development related links
 ### Website
