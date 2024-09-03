@@ -1,6 +1,8 @@
-This page lists details on how to get started with developing Lawnchair. This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of Android development. We also assume that you've read the Lawnchair contributing guide.
+This page lists details on how to get started with developing Lawnchair.
 
-## Common terms
+This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of Android development. We also assume that you've read the Lawnchair contributing guide.
+
+## Common launcher terms
 * Workspace - represents the homescreen
 * Hotseat - represents the dock
 * Allapps - represents the app drawer
@@ -37,3 +39,11 @@ sealed class QsbSearchProvider(...) {
 // ...
 ```
 5. Done! You're ready to open a PR.
+
+## Architecture explanations
+### Handling preferences
+Launcher preferences are handled via the following:
+* [`PreferenceManager` (prefs)](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/lawnchair/src/app/lawnchair/preferences/PreferenceManager.kt), using SharedPreferences as the backend
+* [`PreferenceManager2` (prefs2)](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/lawnchair/src/app/lawnchair/preferences2/PreferenceManager2.kt), using Preference Datastore as the backend
+
+You should prefer `prefs2` over `prefs` for newer settings, as the former provides the ability to use non-primitive data types and getting the default value from `config.xml`.
