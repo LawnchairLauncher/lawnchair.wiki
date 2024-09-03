@@ -5,7 +5,7 @@ The Lawnchair wiki is the official information source for all things relating to
 > Not a developer and want to visit Lawnchair's links? See [the section below](#non-development-related-links).
 
 ## Getting started
-Please read [CONTRUBTING.md](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/CONTRIBUTING.md) for general contributing tips. Please also look at the sidebar for more information.
+Please read [CONTRUBTING.md](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/CONTRIBUTING.md) for general contributing tips. See [Getting started](Getting-started) for additional tips and examples for contributing to Lawnchair. Alongside that, check the sidebar for additional information.
 
 ## Wiki feedback
 Questions? Comments? Create an issue on GitHub.
