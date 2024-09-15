@@ -67,4 +67,4 @@ Icons are added to the `appfilter.xml` file using the `<item>` tag:
 Lawnchair also supports themed icon packs. These are a limited version of icon packs, using `grayscale_icon_map.xml`
 
 ## Acknowledgements
-This guide is based on [https://kvaesitso.mm20.de/docs/developer-guide/integrations/icon-packs.html](Kvaesitso's guide to icon packs).
+This guide is based on [Kvaesitso's guide to icon packs](https://kvaesitso.mm20.de/docs/developer-guide/integrations/icon-packs.html).
