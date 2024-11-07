@@ -9,9 +9,12 @@ This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of An
 * Workspace - represents the homescreen
 * Hotseat - represents the dock
 * Allapps - represents the app drawer
-* Smartspace - represents At a Glance. The smartspace view actually is one of the QSB views (it acts as the first item spanning the whole grid)
+* Smartspace - represents At a Glance. The smartspace view actually is one of the QSB views (it acts as the first item speanning the whole grid)
 * Quickstep - represents the recents view
 * QSB - quick _search bar_. There are three of them: one in the workspace, one in the hotseat, and one in the allapps view.
+* DT2S - double tap to sleep
+* Device Profile - important aspects of the device, like size and orientation
+* IDP - invariant device profile - refers to the the device profile that does not need activity access. This forms the basis of the launcher grid and UI
 
 ## Simple tasks
 ### Adding a new hotseat QSB provider
