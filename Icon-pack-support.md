@@ -181,9 +181,9 @@ Lawnchair's theming engine integrates both standards. The implementation reflect
 
 The two standards are exposed to the user as two independent features, not as a single choice between icon pack types.
 
-* **Icon Pack (`Settings -> General`):** This setting controls the global replacement of application icons. It uses the ADW standard, reading `appfilter.xml` from the selected pack to apply custom, multi-color icons throughout the launcher.
+* **Icon Pack:** This setting controls the global replacement of application icons. It uses the ADW standard, reading `appfilter.xml` from the selected pack to apply custom, multi-color icons throughout the launcher.
 
-* **Themed Icons (`Settings -> Theme & Branding`):** This setting is a cosmetic overlay that applies a monochrome, wallpaper-adaptive theme. It is powered exclusively by a `grayscale_icon_map.xml` source, as the current icon loader library does not yet support parsing app-provided `<monochrome>` drawables.
+* **Themed Icons:** This setting is a cosmetic overlay that applies a monochrome, wallpaper-adaptive theme. It is powered exclusively by a `grayscale_icon_map.xml` source, as the current icon loader library does not yet support parsing app-provided `<monochrome>` drawables.
 
 An icon pack like Lawnicons can provide resources for both features, but the user controls them independently.
 
