@@ -1,23 +1,35 @@
 This page lists details on how to get started with developing Lawnchair.
 
-This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of Android development. We also assume that you've read the Lawnchair contributing guide.
+This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of Android development. We also assume that you've read [the Lawnchair contributing guide](https://github.com/LawnchairLauncher/lawnchair/blob/16-dev/CONTRIBUTING.md).
 
 > [!TIP]
 > Lawnchair is a complex project, containing code both from AOSP and several compatibility layers. It is normal to be confused at first - make sure to take the code step-by-step, making smaller contributions first. Don't try to change all of Launcher3 views to Jetpack Compose as your first contribution!
 
 ## Common launcher terms
+* Launcher - an Android app serving as the "home screen" for a given device
+* Launcher3 - the default AOSP implementation of the launcher
 * Workspace - represents the homescreen
 * Hotseat - represents the dock
 * Allapps - represents the app drawer
-* Smartspace - represents At a Glance. The smartspace view actually is one of the QSB views (it acts as the first item speanning the whole grid)
-* Quickstep - represents the recents view
+* Smartspace - represents At a Glance. The smartspace view actually is one of the QSB views (it acts as the first item spanning the whole grid)
+* Quickstep - represents the Recents view and integration
 * QSB - quick _search bar_. There are three of them: one in the workspace, one in the hotseat, and one in the allapps view.
 * DT2S - double tap to sleep
 * Device Profile - important aspects of the device, like size and orientation
 * IDP - invariant device profile - refers to the the device profile that does not need activity access. This forms the basis of the launcher grid and UI
 
+## Architectural overview
+
+Lawnchair contains several distinct packages, as stated in the contributing guidelines. Each module is described in more detail below:
+- `lawnchair` package - contains all the relevant code relating to Lawnchair customizations, including `PreferenceActivity`
+- `src` package - contains most of the code used to power Launcher3
+- `quickstep` package - connects Launcher3 to the Recents screen, and other system-only behaviors.
+- [`platforms/frameworks/libs/systemui`](https://github.com/LawnchairLauncher/platform_frameworks_libs_systemui) - contains multiple libraries in SystemUI used by Lawnchair. See the linked repository for further information.
+
 ## Simple tasks
+
 ### Adding a new hotseat QSB provider
+
 1. Create a new class in `lawnchair/app/lawnchair/qsb/providers/`. Name it `SearchEngineName`.
 2. Make the class inherit from QsbSearchProvider. Visit the other providers for additional examples. For a website, a general template is as follows:
 ```kotlin
@@ -59,12 +71,14 @@ Compose is used within:
 * Custom bottom sheet pop-ups
 
 ## Preferences system
+
 ### About handling Lawnchair's preferences
+
 Lawnchair's preferences are handled via the following:
 * [`PreferenceManager` (`prefs`)](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/lawnchair/src/app/lawnchair/preferences/PreferenceManager.kt), using SharedPreferences as the backend
 * [`PreferenceManager2` (`prefs2`)](https://github.com/LawnchairLauncher/lawnchair/blob/14-dev/lawnchair/src/app/lawnchair/preferences2/PreferenceManager2.kt), using Preference Datastore as the backend
 
-You should prefer `prefs2` over `prefs` for newer settings, as the former provides the ability to use non-primitive data types and getting the default value from `config.xml`.
+Prefer adding new settings in `prefs2` over `prefs`, as the former provides the ability to use non-primitive data types and getting the default value from `config.xml`.
 
 ### Implementing a new preference
 First, make a new key. We will use `example_pref` as the key, with a `Boolean` type defaulting to `false`. Depending on whether you use `prefs` or `prefs2`, the code may differ slightly. See the below code block for more info.
