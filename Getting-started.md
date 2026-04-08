@@ -18,6 +18,9 @@ This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of An
 * Device Profile - important aspects of the device, like size and orientation
 * IDP - invariant device profile - refers to the the device profile that does not need activity access. This forms the basis of the launcher grid and UI
 
+### Other terminology
+- `MINUS_ONE_PAGE`: refers to the home screen page used by feed integrations, such as Google Feed.
+
 ## Architectural overview
 
 Lawnchair contains several distinct packages, as stated in the contributing guidelines. Each module is described in more detail below:
