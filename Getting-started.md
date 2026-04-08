@@ -19,7 +19,7 @@ This page assumes familiarity with Kotlin, Jetpack Compose, and the basics of An
 * IDP - invariant device profile - refers to the the device profile that does not need activity access. This forms the basis of the launcher grid and UI
 
 ### Other terminology
-- `MINUS_ONE_PAGE`: refers to the home screen page used by feed integrations, such as Google Feed.
+- `MINUS_ONE_PAGE`: refers to the home screen page used by feed integrations, such as Google Feed. One can add a new feed by [creating a service in a different app](https://github.com/FabianTerhorst/DrawerOverlayService) then adding it to Lawnchair's whitelist.
 
 ## Architectural overview
 
